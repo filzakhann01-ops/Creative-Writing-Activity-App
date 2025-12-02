@@ -1,0 +1,12 @@
+
+WRITING ACTIVITY — STREAMLIT + GITHUB
+
+This folder contains two files:
+
+1. app.py — The Streamlit application file. Upload it to your GitHub repo and deploy it on Streamlit.
+2. instructions.txt — This file explains the purpose of the project.
+
+HOW TO USE:
+- Upload app.py to your GitHub repository.
+- Go to https://share.streamlit.io and connect your GitHub repo.
+- Deploy the Streamlit app.
